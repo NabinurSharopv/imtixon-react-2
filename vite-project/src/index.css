@@ -1,1 +1,22 @@
 @import "tailwindcss";
+
+/* Ensure the app root fills the viewport so children using h-full match correctly */
+html, body, #root {
+	height: 100%;
+}
+
+/* Remove default body margin which can cause a page scrollbar */
+body {
+	margin: 0;
+}
+
+/* Hide visible scrollbars but keep the ability to scroll */
+html, body, #root {
+	-ms-overflow-style: none; /* IE and Edge */
+	scrollbar-width: none; /* Firefox */
+}
+
+/* WebKit browsers */
+*::-webkit-scrollbar {
+	display: none;
+}
